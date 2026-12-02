@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://github.com/kellan-agents/websnap",
+    "description": "kellan-agents/websnap: Screenshot and PDF service around Playwright-Chromium",
+    "extended": "designed for a minimal environment like a fly.io sprite, a thing i needed for my evener agent on a sprite setuo",
+    "ts": "2026-12-02",
+    "quotable": false
+  },
+  {
     "url": "https://www.poetryfoundation.org/poems/45118/england-in-1819",
     "description": "England in 1819 - Percy Shelley",
     "extended": "“An old, mad, blind, despised, and dying King;”",
@@ -95,13 +102,6 @@
     "description": "The 2025 Nobel Prize in Chemistry: Metal Organic Frameworks, a lego block for precision chemicals",
     "extended": "Susumu Kitagawa, Richard Robson, and Omar Yaghi were awarded the Nobel Prize for the development of metal-organic frameworks (MOFs), crystalline materials that use metal ions as cornerstones linked by organic molecules. \"Lego blocks\" for composing precise chemical structures, creating highly porous \"molecular rooms\" capable of harvesting water from desert air or capturing carbon dioxide.",
     "ts": "2026-04-10",
-    "quotable": false
-  },
-  {
-    "url": "https://arxiv.org/html/2603.21687v2",
-    "description": "Mirage: The Illusion of Visual Understanding",
-    "extended": "\"In the most extreme case, our model achieved the top rank on a standard chest X-ray question-answering benchmark without access to any images.\" —models act as “super guessers” acting on context clues, and hidden structures in the benchmarks.",
-    "ts": "2026-03-29",
     "quotable": false
   }
 ]

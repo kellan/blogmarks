@@ -12,6 +12,42 @@
     
     
     <entry>
+    <title>kellan-agents/websnap: Screenshot and PDF service around Playwright-Chromium</title>
+    <link href="https://github.com/kellan-agents/websnap" />
+    
+
+      
+      <updated>2026-12-02T14:29:36Z</updated>
+      <id>https://github.com/kellan-agents/websnap</id>
+      <summary type="html">
+        
+          designed for a minimal environment like a fly.io sprite, a thing i needed for my evener agent on a sprite setuo
+        
+      
+          
+      </summary>
+      
+        <category term="agents" />
+      
+        <category term="ai" />
+      
+        <category term="flyio" />
+      
+        <category term="mlp" />
+      
+        <category term="playwright" />
+      
+        <category term="sceenshot" />
+      
+        <category term="sprites" />
+      
+
+      <p>Thank you for using RSS. I appreciate you. <a href="mailto:kellan&#64;pobox.com">Email me</a></p>
+
+    </entry>
+  
+    
+    <entry>
     <title>England in 1819 - Percy Shelley</title>
     <link href="https://www.poetryfoundation.org/poems/45118/england-in-1819" />
     
@@ -3315,38 +3351,6 @@
         <category term="mlp" />
       
         <category term="stablediffusion" />
-      
-
-      <p>Thank you for using RSS. I appreciate you. <a href="mailto:kellan&#64;pobox.com">Email me</a></p>
-
-    </entry>
-  
-    
-    <entry>
-    <title>Introducing SAM 2: The next generation of Meta Segment Anything Model for videos and images</title>
-    <link href="https://ai.meta.com/blog/segment-anything-2/" />
-    
-
-      
-      <updated>2024-07-31T21:17:31Z</updated>
-      <id>https://ai.meta.com/blog/segment-anything-2/</id>
-      <summary type="html">
-        
-          Expands Meta’s SAM model to video for effectively identifying which pixels belong to which objects. Open code, weights and dataset
-        
-      
-          
-      </summary>
-      
-        <category term="ai" />
-      
-        <category term="meta" />
-      
-        <category term="mlp" />
-      
-        <category term="opensource" />
-      
-        <category term="video" />
       
 
       <p>Thank you for using RSS. I appreciate you. <a href="mailto:kellan&#64;pobox.com">Email me</a></p>
