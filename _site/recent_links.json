@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://github.com/kellan/aoc/blob/main/2026/AoC/Day01.lean",
+    "description": "aoc/2026/AoC/Day01.lean at main · kellan/aoc",
+    "extended": "Day 1, Advent of Code, in Lean. So far Lean feels like an excellent choice for AoC",
+    "ts": "2026-12-06",
+    "quotable": false
+  },
+  {
     "url": "https://github.com/kellan-agents/websnap",
     "description": "kellan-agents/websnap: Screenshot and PDF service around Playwright-Chromium",
     "extended": "designed for a minimal environment like a fly.io sprite, a thing i needed for my evener agent on a sprite setuo",
@@ -94,13 +101,6 @@
     "url": "https://www.latent.space/p/materials",
     "description": "Latent Space: ML for Material Science, active learning for chemical discovery 🔬",
     "extended": "Heather Kulik discusses how machine learning and AI are accelerating the discovery of new materials, specifically using active learning to navigate massive chemical search spaces. This approach is being applied to metal-organic frameworks for direct CO2 air capture, essentially using AI as a guide to snap together the right molecular Lego blocks for carbon sequestration.",
-    "ts": "2026-04-10",
-    "quotable": false
-  },
-  {
-    "url": "https://www.nobelprize.org/prizes/chemistry/2025/press-release/",
-    "description": "The 2025 Nobel Prize in Chemistry: Metal Organic Frameworks, a lego block for precision chemicals",
-    "extended": "Susumu Kitagawa, Richard Robson, and Omar Yaghi were awarded the Nobel Prize for the development of metal-organic frameworks (MOFs), crystalline materials that use metal ions as cornerstones linked by organic molecules. \"Lego blocks\" for composing precise chemical structures, creating highly porous \"molecular rooms\" capable of harvesting water from desert air or capturing carbon dioxide.",
     "ts": "2026-04-10",
     "quotable": false
   }

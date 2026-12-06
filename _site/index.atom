@@ -12,6 +12,38 @@
     
     
     <entry>
+    <title>aoc/2026/AoC/Day01.lean at main · kellan/aoc</title>
+    <link href="https://github.com/kellan/aoc/blob/main/2026/AoC/Day01.lean" />
+    
+
+      
+      <updated>2026-12-06T18:04:50Z</updated>
+      <id>https://github.com/kellan/aoc/blob/main/2026/AoC/Day01.lean</id>
+      <summary type="html">
+        
+          Day 1, Advent of Code, in Lean. So far Lean feels like an excellent choice for AoC
+        
+      
+          
+      </summary>
+      
+        <category term="adventofcode" />
+      
+        <category term="aoc" />
+      
+        <category term="lean" />
+      
+        <category term="mlp" />
+      
+        <category term="programming" />
+      
+
+      <p>Thank you for using RSS. I appreciate you. <a href="mailto:kellan&#64;pobox.com">Email me</a></p>
+
+    </entry>
+  
+    
+    <entry>
     <title>kellan-agents/websnap: Screenshot and PDF service around Playwright-Chromium</title>
     <link href="https://github.com/kellan-agents/websnap" />
     
@@ -3321,36 +3353,6 @@
         <category term="mlp" />
       
         <category term="platform" />
-      
-
-      <p>Thank you for using RSS. I appreciate you. <a href="mailto:kellan&#64;pobox.com">Email me</a></p>
-
-    </entry>
-  
-    
-    <entry>
-    <title>FLUX from Black Forest Labs</title>
-    <link href="https://blackforestlabs.ai/announcing-black-forest-labs/" />
-    
-
-      
-      <updated>2024-08-05T02:58:15Z</updated>
-      <id>https://blackforestlabs.ai/announcing-black-forest-labs/</id>
-      <summary type="html">
-        
-          “Flux, 12b parameters open source text-to-image model to date, developed by Black Forest Labs—the original team behind Stable Diffusion.”
-        
-      
-          
-      </summary>
-      
-        <category term="ai" />
-      
-        <category term="genai" />
-      
-        <category term="mlp" />
-      
-        <category term="stablediffusion" />
       
 
       <p>Thank you for using RSS. I appreciate you. <a href="mailto:kellan&#64;pobox.com">Email me</a></p>
